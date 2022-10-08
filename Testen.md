@@ -1,0 +1,1 @@
+Ik heb uiteraard gedurende het proces getest of alles er goed uitzag en of de verhoudingen klopte. 
