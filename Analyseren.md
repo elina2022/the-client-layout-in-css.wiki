@@ -1,0 +1,1 @@
+Voor deze opdracht moesten wij layouts namaken met grid. Ik had er eerder wat videos over gekeken dus het was een bekend concept voor mij. De termen waren alleen wel wat vervaagd aangezien ik het sinds die videos nog nooit had moeten toepassen op mijn ontwerpen. Na de college werd het allemaal weer wat helderder en kon ik meteen aan de slag.
