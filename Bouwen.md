@@ -1,0 +1,2 @@
+Toen ben ik aan de slag gegaan. Ik heb eerst alle elementen een benaming gegeven die ik in alle layouts kon gebruiken. 
+Daarna heb ik voor elk ontwerp het juiste aantal columns, rows en verhoudingen toegepast. De 'Basic Layouts' gingen erg gemakkelijk. De 'Advanced Layouts' duurde wat langer maar ik heb de eerste paar voor elkaar gekregen na wat dingen geprobeerd te hebben.
